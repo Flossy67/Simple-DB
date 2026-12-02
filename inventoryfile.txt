@@ -1,0 +1,10 @@
+1,Mac Pro,$6999.99,7,N/A,0
+2,Big Mac Meal 10000ct.,$56900.00,10,N/A,0
+3,RTX 5090,$1999.99,12,2026-12-01,10
+4,PS5 Pro,$699.99,10,N/A,0
+5,Herman Miller Aeron,$1444.00,10,N/A,0
+6,TOTO NX2 Luxury Toilet,$23072.00,10,N/A,0
+7,Herbeau Dagobert Wooden Toilet Throne,$15833.00,10,N/A,0
+8,Median T Swift Ticket,$1088.56,10,N/A,0
+9,Median NYC Monthly Rent,$3425.00,10,N/A,0
+10,LG 88-inch 8k 120hz Smart TV,$19576.65,10,N/A,0

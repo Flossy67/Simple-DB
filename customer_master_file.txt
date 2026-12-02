@@ -1,0 +1,5 @@
+1, Donald Trump, 1600 Pennsylvania Avenue NW, Washington, District of Columbia, United States, 400000
+2, James Vance, 1 Observatory Circle NW, Washington, District of Columbia, United States, 284600
+3, Mike Johnson, 45 Independence Ave SW, Washington, District of Columbia, United States, 223500
+4, Chuck Grassley, 50 Constitution Ave NE, Washington, District of Columbia, United States, 193400
+5, Marco Rubio, 2201 C Street NW, Washington, District of Columbia, United States, 250600
